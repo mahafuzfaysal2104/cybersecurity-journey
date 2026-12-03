@@ -1,7 +1,7 @@
 # Pre-Security Labs on TryHackMe
 
 **Date:** 03 December 2026  
-**Author:** Mahafuz Faysal  
+**Author:** MD Mahafuz Faysal  
 **Post:** 01
 
 ## My journey so far
