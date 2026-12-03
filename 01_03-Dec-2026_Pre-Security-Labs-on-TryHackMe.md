@@ -16,64 +16,149 @@ I completed these labs hands-on on TryHackMe, task by task, following each lab s
 
 What I learned across these sections: the basics of cyber security, how computers work, how operating systems work, how networks work, and how the web works. That took my knowledge from the very beginning to a clear foundation. Now I understand the base that penetration testing builds on: computers, operating systems, networks, and the web. I am still learning, and I will keep building on this foundation.
 
-Below is the overview of the sections I have completed so far.
+Below is the overview of the sections I have completed so far. For each lab I have written what I learned from it, and how it will help me in the future.
 
 ## Section 1: Introduction to Cyber Security
 
-Three labs, all completed:
+### Offensive Security Intro
 
-1. Offensive Security Intro
-2. Defensive Security Intro
-3. Careers in Cyber Security
+**What I learned:** What offensive security is, how attackers think, and how a penetration tester finds weaknesses in a system.
 
-This section gave me the starting picture: what offensive security is, what defensive security is, and what careers exist in cyber security.
+**How it will help me in future:** This is the base of my goal. In the Junior Penetration Tester path, and in Red Team work, I will use this way of thinking every day: find the weakness first, then show how it can be fixed.
+
+### Defensive Security Intro
+
+**What I learned:** What defensive security is, how defenders protect systems, and how the Blue Team detects and stops attacks.
+
+**How it will help me in future:** A penetration tester must understand defence too. Knowing how defenders work helps me write better reports, and it will help me in SOC work, where defence is the main job.
+
+### Careers in Cyber Security
+
+**What I learned:** What careers exist in cyber security, what each role does, and which skills each role needs.
+
+**How it will help me in future:** It helped me choose my direction clearly: SOC as the entry route, with Red Team practice alongside it. I know now which roles to aim for and what to learn next.
 
 ## Section 2: Computer Fundamentals
 
-Five labs:
+### Inside a Computer System
 
-1. Inside a Computer System
-2. Computer Types
-3. Client Server Basics
-4. Virtualization Basics
-5. Cloud Computing Fundamentals
+**What I learned:** What is inside a computer, how its parts work together, and how data moves inside it.
 
-This section covered how a computer works from the inside, the types of computers, how clients and servers talk to each other, virtualization, and the basics of cloud computing.
+**How it will help me in future:** In penetration testing I will work with systems every day. Knowing what is inside a computer helps me understand where a problem is, and in which part of the system it happens.
+
+### Computer Types
+
+**What I learned:** The different types of computers and devices, and what each type is used for.
+
+**How it will help me in future:** Systems I test will not all be the same. Knowing computer types helps me understand the target I am working with before I start testing it.
+
+### Client Server Basics
+
+**What I learned:** How clients and servers talk to each other, and how a request goes from a user to a server and back.
+
+**How it will help me in future:** Almost everything in penetration testing and in SOC work is client and server. This helps me in the Web and Network sections of the Junior Penetration Tester path, and in understanding how attacks and defences work over a network.
+
+### Virtualization Basics
+
+**What I learned:** What virtualization is, what hypervisors and virtual machines are, and how containers work.
+
+**How it will help me in future:** I use virtual machines for my own lab practice, and real systems I test are often virtual. This helps me set up labs safely and understand virtual systems in future work.
+
+### Cloud Computing Fundamentals
+
+**What I learned:** What cloud computing is, and how services run in the cloud instead of on one computer.
+
+**How it will help me in future:** Many companies now run in the cloud. This helps me in the Cloud Security part of my learning, and in understanding cloud targets in future penetration testing work.
 
 ## Section 3: Operating System Basics
 
-Five labs:
+### Operating System Introduction
 
-1. Operating System Introduction
-2. Windows Basics
-3. Linux CLI Basics
-4. Windows CLI Basics
-5. Operating System Security
+**What I learned:** What an operating system is, what it does, and how it manages the computer.
 
-This section covered operating systems from the beginning, working with Windows and Linux from the command line, and the basics of operating system security.
+**How it will help me in future:** Every system I test runs an operating system. This is the base for everything after it: Windows, Linux, and operating system security.
+
+### Windows Basics
+
+**What I learned:** How Windows works, its parts, and how to use it.
+
+**How it will help me in future:** Most company computers run Windows. This helps me in SOC work, in understanding Windows systems I will defend or test, and in the Windows parts of the Junior Penetration Tester path.
+
+### Linux CLI Basics
+
+**What I learned:** How to use Linux from the command line, and the basic commands to move around and work in Linux.
+
+**How it will help me in future:** Linux is the main system for penetration testing tools, including Kali Linux. This helps me in almost every later section, especially in the Red Team labs where I will use the Linux command line daily.
+
+### Windows CLI Basics
+
+**What I learned:** How to use Windows from the command line, and the basic commands to work in Windows.
+
+**How it will help me in future:** This helps me in SOC and Windows work, where the command line is faster than clicking, and in understanding Windows systems during testing.
+
+### Operating System Security
+
+**What I learned:** How operating systems can be attacked, and how they are protected.
+
+**How it will help me in future:** This connects directly to penetration testing and SOC work. Knowing how an operating system is secured helps me find where it is weak, and helps me explain how to fix it.
 
 ## Section 5: Network Fundamentals
 
-Five labs:
+### What is Networking
 
-1. What is Networking
-2. Intro to LAN
-3. OSI Model
-4. Packets and Frames
-5. Extending Your Networks
+**What I learned:** What networking is, and how computers connect and talk to each other.
 
-This section covered networking from the beginning: what networking is, local area networks, the OSI model, how packets and frames move, and how networks are extended.
+**How it will help me in future:** Networking is the base of all cyber security work. This helps me in every later section, especially in the Network parts of the Junior Penetration Tester path and in SOC alert work.
+
+### Intro to LAN
+
+**What I learned:** What a local area network is, and how computers connect inside one network.
+
+**How it will help me in future:** Company networks are LANs. This helps me understand the network I am defending or testing, and how traffic moves inside it.
+
+### OSI Model
+
+**What I learned:** The OSI model, its layers, and what each layer does.
+
+**How it will help me in future:** The OSI model is used in networking, in SOC work, and in penetration testing to find where a problem is. When something goes wrong, I can now say which layer it is in.
+
+### Packets and Frames
+
+**What I learned:** What packets and frames are, and how data is broken into pieces and sent across a network.
+
+**How it will help me in future:** This helps me in network analysis, in reading tools like Wireshark, and in the Network sections of the Junior Penetration Tester path, where I will look at real traffic.
+
+### Extending Your Networks
+
+**What I learned:** How networks are extended, and how larger networks are built from smaller ones.
+
+**How it will help me in future:** Real company networks are large. This helps me understand bigger networks in future work, and how traffic moves between different parts of a network.
 
 ## Section 6: How the Web Works
 
-Four labs:
+### DNS in Detail
 
-1. DNS in Detail
-2. HTTP in Detail
-3. How Websites Work
-4. Putting It All Together
+**What I learned:** What DNS is, and how a website name is turned into an address a computer can reach.
 
-This section covered how the web works: DNS, HTTP, how websites work, and then putting it all together.
+**How it will help me in future:** DNS is used in every web attack and in web defence. This helps me in the Web sections of the Junior Penetration Tester path, and in SOC work where DNS is often part of an alert.
+
+### HTTP in Detail
+
+**What I learned:** What HTTP is, and how a browser and a web server talk to each other.
+
+**How it will help me in future:** Web testing is mostly HTTP. This helps me in the Web Hacking sections of the Junior Penetration Tester path, and in understanding how web attacks work.
+
+### How Websites Work
+
+**What I learned:** How a website is built and how it works from the browser to the server.
+
+**How it will help me in future:** To test a website, I must first understand how it works. This helps me in web penetration testing, and in my bug bounty learning, where websites are the target.
+
+### Putting It All Together
+
+**What I learned:** How DNS, HTTP, and websites all work together as one system.
+
+**How it will help me in future:** This joined the whole picture for me. In future work, when I test a website or look at a web alert, I will use this full picture, not just one part of it.
 
 ## What is next
 
