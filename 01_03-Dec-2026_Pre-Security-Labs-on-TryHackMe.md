@@ -196,6 +196,11 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 I will keep going through Pre-Security, one section at a time, and I will update each completed section here as I finish it.
 
+## Also posted on
+
+- LinkedIn: *link will be added once posted*
+- Hashnode: *link will be added once posted*
+
 ---
 
 *I am just after graduation with my degree in Networking and Information Systems, and I am learning cybersecurity every day through hands-on labs and Red Team practice. I am still learning, always eager to learn, and working hard to grow in cybersecurity.*
