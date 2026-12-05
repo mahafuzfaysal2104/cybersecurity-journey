@@ -10,7 +10,7 @@ I finished a course called Bug Bounty from Scratch on Coursera, by Packt, in Oct
 
 Before this course, I knew bug bounty mostly by name. I knew people find problems in websites and get paid for reporting them, but I did not know how the whole thing actually works — how a program runs, how to pick one, what to look for, or how to report what I find. This course answered all of that, from the very beginning to the end.
 
-My goal is to become a penetration tester and a bug hunter. This course is the theory base for that goal. The hands-on practice comes from my TryHackMe labs and the Defronix Bug Bounty Free Training playlist, which is my main roadmap. But this course is where I first learned, in full detail, what bug bounty really is.
+My goal is to become a penetration tester and a bug hunter. This course is the theory base for that goal. The hands-on practice comes from my TryHackMe labs. But this course is where I first learned, in full detail, what bug bounty really is.
 
 ## Overview: what I learned, and how I will use it
 
@@ -102,7 +102,7 @@ I learned the non-technical side: ethics, knowing the rules of a program, and co
 
 ## Summary
 
-This course gave me the full theory of bug bounty in one place: what it is, where the programs live, how to choose one, what vulnerabilities to look for, which tools and methods to use, and how to report what I find. What I did not get from this course is hands-on practice — that part was theoretical. The practice comes next: my TryHackMe labs, the Defronix playlist, and then real hunting on platforms like **HackerOne**, **Bugcrowd**, and **Intigriti**, in scope, by the rules, and with good reports.
+This course gave me the full theory of bug bounty in one place: what it is, where the programs live, how to choose one, what vulnerabilities to look for, which tools and methods to use, and how to report what I find. What I did not get from this course is hands-on practice — that part was theoretical. The practice comes next: my TryHackMe labs, and then real hunting on platforms like **HackerOne**, **Bugcrowd**, and **Intigriti**, in scope, by the rules, and with good reports.
 
 ## My certificate
 
