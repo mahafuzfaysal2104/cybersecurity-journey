@@ -118,6 +118,5 @@ I completed this course in October 2026 and earned the certificate from Coursera
 
 ## Also posted on
 
-- LinkedIn: *link will be added once posted*
+- LinkedIn: [Bug Bounty from Scratch — LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7516454805381320704/)
 - Hashnode: *link will be added once posted*
-
