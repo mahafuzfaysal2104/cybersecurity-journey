@@ -13,10 +13,8 @@ I'm just after graduation with my degree in Networking and Information Systems, 
 
 ## What I'm learning now
 
-- **Defronix Bug Bounty Free Training** — Day-1 and Day-2 completed
-- **TryHackMe Pre Security** — 18 of 31 rooms completed (58%)
-- **Google Cybersecurity Professional Certificate** — in progress
-- Next cert target: Security+
+- Fully focused on the TryHackMe path to Red Teaming, aspiring to become a Security Analyst.
+- Continuing to earn the Google Cybersecurity Professional Certificate from Coursera.
 
 ## Links
 
