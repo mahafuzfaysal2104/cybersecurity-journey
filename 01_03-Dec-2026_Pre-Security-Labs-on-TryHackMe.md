@@ -8,7 +8,7 @@
 
 I have been working through these labs for the last six months, more than six months actually. I was learning and completing the labs, but I was not updating anything anywhere. So I have decided to update each section from now on, one by one, starting with this post.
 
-My goal is to become a Junior Penetration Tester. Inside TryHackMe Learning, the first task is Computer Science Basics. In that, Pre-Security comes first, and then CCO certifications. So before anything else, I have to complete Pre-Security. That is why I started with Pre-Security.
+My goal is to become a Junior Penetration Tester just for now, but I am keen to learn through Red Teaming. Inside TryHackMe Learning, the first task is Computer Science Basics. In that, Pre-Security comes first, and then CCO certifications. So before anything else, I have to complete Pre-Security. That is why I started with Pre-Security.
 
 ## Overview: what I learned, how I practised, and how far it took me
 
