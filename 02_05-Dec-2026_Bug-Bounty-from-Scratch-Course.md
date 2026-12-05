@@ -120,6 +120,11 @@ I completed this course in October 2026 and earned the certificate from Coursera
 
 The theory from this course is done. Now the practice continues: TryHackMe Pre-Security is complete, and I am moving on to Cyber Security 101, then the Junior Penetration Tester path. I will keep practising on labs and on the Defronix playlist, and when I am ready, I will start hunting on real bug bounty platforms — in scope, by the rules, and with good reports.
 
+## Also posted on
+
+- LinkedIn: *link will be added once posted*
+- Hashnode: *link will be added once posted*
+
 ---
 
 *I am just after graduation with my degree in Networking and Information Systems, and I am learning cybersecurity every day through hands-on labs and Red Team practice. I am still learning, always eager to learn, and working hard to grow in cybersecurity.*
