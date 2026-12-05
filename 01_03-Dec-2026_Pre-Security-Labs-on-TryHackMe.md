@@ -192,6 +192,12 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 **How it will help me in future:** This joined the whole picture for me. In future work, when I test a website or look at a web alert, I will use this full picture, not just one part of it.
 
+## My certificate
+
+I completed the TryHackMe Pre-Security path in December 2026. The certificate for this path is the Pre-Security certificate.
+
+**Certificate:** *link will be added once shared*
+
 ## Also posted on
 
 - LinkedIn: *link will be added once posted*
