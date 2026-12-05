@@ -192,15 +192,8 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 **How it will help me in future:** This joined the whole picture for me. In future work, when I test a website or look at a web alert, I will use this full picture, not just one part of it.
 
-## What is next
-
-I will keep going through Pre-Security, one section at a time, and I will update each completed section here as I finish it.
-
 ## Also posted on
 
 - LinkedIn: *link will be added once posted*
 - Hashnode: *link will be added once posted*
 
----
-
-*I am just after graduation with my degree in Networking and Information Systems, and I am learning cybersecurity every day through hands-on labs and Red Team practice. I am still learning, always eager to learn, and working hard to grow in cybersecurity.*
