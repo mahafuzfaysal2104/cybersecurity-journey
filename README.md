@@ -16,7 +16,7 @@ I'm just after graduation with my degree in Networking and Information Systems, 
 - Fully focused on the TryHackMe path to Red Teaming, aspiring to become a Security Analyst.
 - Continuing to earn the Google Cybersecurity Professional Certificate from Coursera.
 
-## Links
+## Profile
 
-- LinkedIn: https://www.linkedin.com/in/mahafuzfaysal2104/
-- Hashnode: _add link once the profile is ready_
+[- LinkedIn](https://www.linkedin.com/in/mahafuzfaysal2104/)
+[- Hashnode](https://hashnode.com/@mahafuzfaysal2104)
