@@ -102,6 +102,38 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 **How it will help me in future:** This connects directly to penetration testing and SOC work. Knowing how an operating system is secured helps me find where it is weak, and helps me explain how to fix it.
 
+## Section 4: Software Basics
+
+### Lab One: Data Representation
+
+**What I learned:** How computers store data as binary, what bits and bytes are, how numbers and colours are represented, and how hexadecimal works. For example, 240 in decimal is 11110000 in binary and F0 in hex.
+
+**How it will help me in future:** This is the base of how data is stored and read inside a computer. It helps me in encoding and decoding work, in reading data during testing, and in later sections where I will work with files, payloads, and network data.
+
+### Lab Two: Data Encoding
+
+**What I learned:** How text is turned into numbers that a computer can store, and the different character sets: ASCII, ISO-8859-1 and ISO-8859-2, and Unicode with UTF-8, UTF-16, and UTF-32.
+
+**How it will help me in future:** Encoding is used everywhere in web work. This helps me in web penetration testing, where encoding is often part of how attacks and bypasses work, and in understanding how data moves between systems.
+
+### Lab Three: Python: Simple Demo
+
+**What I learned:** The basics of Python by building a Guess the Number game: variables, print() to show text, int() to change input into a number, if/elif/else conditions, and while loops to repeat until the guess is right.
+
+**How it will help me in future:** Python is the main language for security tools and automation. This is my first step toward writing my own scripts for recon, scanning, and automation in penetration testing and bug bounty work.
+
+### Lab Four: JavaScript: Simple Demo
+
+**What I learned:** The basics of JavaScript in Node.js, by building the same Guess the Number game: let for variables, const for values that never change, Math.random() for a random secret number, console.log() to show text, readline to wait for my guess, parseInt() to change text into a number, and while loops with if/else if/else hints.
+
+**How it will help me in future:** JavaScript is the language of the web. Understanding it helps me in web penetration testing and bug bounty work, where I will read website code, test how it behaves, and work with attacks like XSS.
+
+### Lab Five: Database SQL Basics
+
+**What I learned:** What a database is, how information is stored in tables with columns and rows, and how one row is one complete record. I practised SQL queries on a café database: SELECT to choose columns, FROM to choose the table, WHERE to filter rows, and ORDER BY to sort results.
+
+**How it will help me in future:** SQL is the base of SQL injection, one of the OWASP Top 10. Understanding databases and queries helps me find and explain SQL injection in web testing, and in SOC work when I need to search through data.
+
 ## Section 5: Network Fundamentals
 
 ### Lab One: What is Networking
