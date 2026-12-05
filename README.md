@@ -18,5 +18,5 @@ I'm just after graduation with my degree in Networking and Information Systems, 
 
 ## Profile
 
-[- LinkedIn](https://www.linkedin.com/in/mahafuzfaysal2104/)
+[- LinkedIn](https://www.linkedin.com/in/mahafuzfaysal2104/)  
 [- Hashnode](https://hashnode.com/@mahafuzfaysal2104)
