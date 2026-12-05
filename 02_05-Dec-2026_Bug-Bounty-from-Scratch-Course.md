@@ -72,11 +72,11 @@ I learned what kinds of **vulnerabilities** exist — software flaws, network fl
 | **SQL injection** | error-based, time-based, blind, join-based |
 | **XSS** | reflected, stored, DOM-based |
 | **RCE** | remote code execution |
-| **Privilege escalation** | — |
-| **Subdomain takeover** | — |
-| **Information leaks** | — |
-| **Code injection** | — |
-| **Business logic flaws** | — |
+| **Privilege escalation** | vertical, horizontal |
+| **Subdomain takeover** | dangling DNS records, unclaimed services |
+| **Information leaks** | verbose errors, exposed source code, sensitive data in responses |
+| **Code injection** | command injection, server-side template injection |
+| **Business logic flaws** | price manipulation, race conditions, workflow bypass |
 
 I also learned the methods behind them, like advanced enumeration, code analysis, and **SSL analysis**.
 
