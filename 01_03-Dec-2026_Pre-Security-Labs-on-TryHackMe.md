@@ -192,11 +192,37 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 **How it will help me in future:** This joined the whole picture for me. In future work, when I test a website or look at a web alert, I will use this full picture, not just one part of it.
 
-## My certificate
+## *Section 7: Attacks & Defenses*
 
-I completed the TryHackMe Pre-Security path in December 2026. The certificate for this path is the Pre-Security certificate.
+### Lab 01: The CIA Triad
 
-**Certificate:** In process
+**What I learned:** The three pillars of cyber security: Confidentiality, Integrity, and Availability. Confidentiality keeps information private, Integrity keeps it correct and unchanged, and Availability keeps it reachable when it is needed. Together they shape how I think about protecting a system.
+
+**How it will help me in future:** Every security decision I make in SOC work and penetration testing comes back to the CIA Triad. When I look at an incident or a weakness, I can now say which pillar it breaks and what it puts at risk.
+
+### Lab 02: Cryptography Concepts
+
+**What I learned:** How encryption protects data: symmetric encryption uses one shared key, asymmetric encryption uses a public and private key pair. I learned the key distribution problem and the mailbox analogy, how HTTPS uses a hybrid approach — asymmetric encryption to exchange the key, symmetric encryption for the bulk data — and how certificates and Certificate Authorities prove a website is genuine.
+
+**How it will help me in future:** Encryption is behind almost everything on the web: HTTPS, logins, and secure data. Understanding it helps me in web penetration testing and in SOC work when I need to explain how data is protected or where it can be exposed.
+
+### Lab 03: Become a Hacker
+
+**What I learned:** How to think like an attacker and chain small weaknesses into full access. On the practice shop I found the hidden login page with Gobuster — only /login loaded, the other pages gave 404 — then used Hydra to run a dictionary attack and found the admin password "qwerty". One weak password plus one hidden page was enough to take over the account. I also learned the core terms: Scope, Vulnerability, Exploit, Enumeration, Credentials, Authentication, and Dictionary attack.
+
+**How it will help me in future:** This is the offensive mindset at the base of penetration testing and bug bounty work. Enumeration, finding hidden pages, and chaining weaknesses are the skills I will use every day as a Red Team learner.
+
+### Lab 04: Become a Defender
+
+**What I learned:** How to think like a defender by mapping the client's infrastructure like a city: employee devices are the homes, the web server is the shop, the mail server is the post office, the firewall is the city gate, and the internet is everything outside the walls. An attacker compromises one asset and pivots to the next, so I learned the five defender moves: Prevention, Detection, Mitigation, Analysis, and Response — plus the defender principles: threat anticipation, attack awareness, risk prioritization, and continuous adaptation. No single tool stops every attack, so layered defences make it much harder for an attacker to succeed.
+
+**How it will help me in future:** This is the daily shape of Blue Team and SOC work: map what needs protecting, decide what matters most, and layer protection around it. It mirrors the SOC analyst role I am aiming for.
+
+## My certificates
+
+I completed the TryHackMe Pre-Security path on 06 December 2026.
+
+**Certificate:** [Pre-Security Professional Certificate (SEC0)]() "In Process"
 
 ## Also posted on
 
