@@ -121,18 +121,46 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 **What I learned:** The basics of Python by building a Guess the Number game: variables, print() to show text, int() to change input into a number, if/elif/else conditions, and while loops to repeat until the guess is right.
 
 **How it will help me in future:** Python is the main language for security tools and automation. This is my first step toward writing my own scripts for recon, scanning, and automation in penetration testing and bug bounty work.
+**Commands I used:**
+
+- `import random` — Task 2 Variables — brings in Python's random-number tools, so the game can pick a secret number.
+- `random.randint(1, 20)` — Task 2 Variables — picks a whole number between 1 and 20 as the secret number. Breakdown: `random` is the toolset, `randint` means random integer, `(1, 20)` is the range from 1 to 20.
+- `print()` — Task 2 Variables — shows text on the screen.
+- `input()` — Task 2 Variables — waits for my guess and reads what I type.
+- `int()` — Task 2 Variables — changes the typed text into a number, so it can be compared with the secret number.
+- `tries = tries + 1` — Task 2 Variables — adds 1 to the guess count after each guess.
+- `if / elif / else` — Task 3 Conditionals — checks the guess: right, too high, too low, or out of range.
+- `while guess != secret` — Task 4 Iterations — repeats the guessing until the guess matches the secret number. Breakdown: `while` means repeat while the condition is true, `guess != secret` means the guess is not yet the secret number.
+
 
 ### Lab 04: JavaScript: Simple Demo
 
 **What I learned:** The basics of JavaScript in Node.js, by building the same Guess the Number game: let for variables, const for values that never change, Math.random() for a random secret number, console.log() to show text, readline to wait for my guess, parseInt() to change text into a number, and while loops with if/else if/else hints.
 
 **How it will help me in future:** JavaScript is the language of the web. Understanding it helps me in web penetration testing and bug bounty work, where I will read website code, test how it behaves, and work with attacks like XSS.
+**Commands I used:**
+
+- `node demo.js` — Tasks 1–3 — runs the JavaScript file. Breakdown: `node` is Node.js, which runs JavaScript outside the browser, `demo.js` is the file to run.
+- `let` and `const` — Tasks 1–3 — store values. `let` is for values that change, like my guess, `const` is for values that never change.
+- `Math.floor(Math.random()*20)+1` — Tasks 1–3 — makes the secret number. Breakdown: `Math.random()` gives a random decimal from 0 to below 1, `*20` scales it to 0–20, `Math.floor()` rounds it down to a whole number, `+1` shifts it to 1–20.
+- `console.log()` — Tasks 1–3 — shows text on the screen.
+- `readline` — Tasks 1–3 — waits for my guess and reads what I type.
+- `parseInt(text, 10)` — Tasks 1–3 — changes the typed text into a number. Breakdown: `parseInt` means parse to an integer, `text` is what I typed, `10` means base 10, normal decimal numbers.
+- `if / else if / else` — Conditional Statements task — gives a hint when the guess is too high, too low, or out of range.
+- `while` loop — Iterations task — repeats the guessing until the guess is right.
+
 
 ### Lab 05: Database SQL Basics
 
 **What I learned:** What a database is, how information is stored in tables with columns and rows, and how one row is one complete record. I practised SQL queries on a café database: SELECT to choose columns, FROM to choose the table, WHERE to filter rows, and ORDER BY to sort results.
 
 **How it will help me in future:** SQL is the base of SQL injection, one of the OWASP Top 10. Understanding databases and queries helps me find and explain SQL injection in web testing, and in SOC work when I need to search through data.
+**Commands I used:**
+
+- `SELECT * FROM Orders` — Task 2 — shows all rows from the Orders table. Breakdown: `SELECT` means choose, `*` means all columns, `FROM Orders` means from the Orders table.
+- `WHERE drink = 'Coffee'` — Task 2 — keeps only the rows where the drink is Coffee.
+- `ORDER BY price` — Task 2 — sorts the results by price, lowest first. `ORDER BY price DESC` sorts highest first.
+
 
 ## *Section 5: Network Fundamentals*
 
@@ -211,6 +239,11 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 **What I learned:** How to think like an attacker and chain small weaknesses into full access. On the practice shop I found the hidden login page with Gobuster — only /login loaded, the other pages gave 404 — then used Hydra to run a dictionary attack and found the admin password "qwerty". One weak password plus one hidden page was enough to take over the account. I also learned the core terms: Scope, Vulnerability, Exploit, Enumeration, Credentials, Authentication, and Dictionary attack.
 
 **How it will help me in future:** This is the offensive mindset at the base of penetration testing and bug bounty work. Enumeration, finding hidden pages, and chaining weaknesses are the skills I will use every day as a Red Team learner.
+**Commands I used:**
+
+- `gobuster dir --url http://www.onlineshop.thm/ -w /usr/share/wordlists/dirbuster/directory-list.txt` — Task 2 — finds hidden pages on the website automatically, instead of trying page names by hand one by one. Breakdown: `gobuster` is the tool, `dir` uses directory and file enumeration mode, `--url http://www.onlineshop.thm/` sets the target website, `-w /usr/share/wordlists/dirbuster/directory-list.txt` specifies the wordlist file with page names to try. It found `/login`, the hidden page.
+- `hydra -l admin -P passlist.txt www.onlineshop.thm http-post-form "/login:username=^USER^&password=^PASS^:F=incorrect" -V` — Task 3 — runs a dictionary attack on the login page to find a weak password. Breakdown: `hydra` is the command-line tool used to perform the dictionary attack, `-l admin` attempts to log in using the username admin, `-P passlist.txt` specifies the password list to try, `www.onlineshop.thm` sets the target website, `http-post-form` indicates that this is an HTTP POST request form, `"/login:username=^USER^&password=^PASS^:F=incorrect"` specifies how the login request is sent and how Hydra determines whether a login attempt has failed, `-V` enables verbose output, which displays each username and password attempted. It found the admin password `qwerty`.
+
 
 ### Lab 04: Become a Defender
 
