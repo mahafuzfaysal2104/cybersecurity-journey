@@ -46,7 +46,7 @@ Everything here was theoretical, but I learned which tool is used for what: **Bu
 
 I learned what kinds of **vulnerabilities** exist — software flaws, network flaws, and configuration flaws — and how each one is exploited: **SQL injection** (error-based, time-based, blind, and join-based), **XSS** (reflected, stored, and DOM-based), **RCE** (remote code execution), **privilege escalation**, **subdomain takeover**, **information leaks**, **code injection**, and **business logic flaws**. I also learned the methods behind them, like advanced enumeration, code analysis, and **SSL analysis**.
 
-### Choosing a program — VDP vs Bug Bounty Programs (BBP)
+### Choosing a program — VDP vs BBP
 
 I learned how to select a bug and a program. There are two main kinds of programs. A **VDP (Vulnerability Disclosure Program)** does not pay money; reporting there improves your ranking and reputation. A **BBP (Bug Bounty Program)** sets a prize and pays a monetary reward for valid findings. Programs can also be **public** or **private**: a public program is open to anyone, while a private program is invite-only, for hunters the platform already trusts. I learned to read a program's rules, check how open and clear it is, and look at its **response** — how the team replies — to judge whether the program is really valid.
 
