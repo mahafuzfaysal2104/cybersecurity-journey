@@ -196,7 +196,7 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 I completed the TryHackMe Pre-Security path in December 2026. The certificate for this path is the Pre-Security certificate.
 
-**Certificate:** *link will be added once shared*
+**Certificate:** In process
 
 ## Also posted on
 
