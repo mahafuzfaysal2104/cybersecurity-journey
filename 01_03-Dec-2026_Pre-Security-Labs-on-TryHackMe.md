@@ -22,7 +22,7 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 ### Lab 01: Offensive Security Intro
 
-**What I learned:** What offensive security is, how attackers think, and how a penetration tester finds weaknesses in a system.
+**What I learned:** What offensive security is, how attackers think, and how I find weaknesses in a system as a penetration tester.
 
 **How it will help me in future:** This is the base of my goal. In the Junior Penetration Tester path, and in Red Team work, I will use this way of thinking every day: find the weakness first, then show how it can be fixed.
 
@@ -30,7 +30,7 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 **What I learned:** What defensive security is, how defenders protect systems, and how the Blue Team detects and stops attacks.
 
-**How it will help me in future:** A penetration tester must understand defence too. Knowing how defenders work helps me write better reports, and it will help me in SOC work, where defence is the main job.
+**How it will help me in future:** I must understand defence too. Knowing how defenders work helps me write better reports, and it will help me in SOC work, where defence is the main job.
 
 ### Lab 03: Careers in Cyber Security
 
@@ -160,7 +160,7 @@ Below is the overview of the sections I have completed so far. For each lab I ha
 
 **How it will help me in future:** This helps me in network analysis, in reading tools like Wireshark, and in the Network sections of the Junior Penetration Tester path, where I will look at real traffic.
 
-### Lab 05: Extending Your Networks
+### Lab 05: Extending Networks
 
 **What I learned:** How networks are extended, and how larger networks are built from smaller ones.
 
