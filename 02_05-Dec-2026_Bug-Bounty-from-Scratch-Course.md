@@ -8,7 +8,7 @@
 
 I finished a course called Bug Bounty from Scratch on Coursera, by Packt, in October 2026. It is a beginner course, 13 modules, and it gave me the full theory of bug bounty in one place.
 
-Before this course, I knew bug bounty mostly by name. I knew people find problems in websites and get paid for reporting them, but I did not know how the whole thing actually works — how a program runs, how to pick one, what to look for, or how to report what you find. This course answered all of that, from the very beginning to the end.
+Before this course, I knew bug bounty mostly by name. I knew people find problems in websites and get paid for reporting them, but I did not know how the whole thing actually works — how a program runs, how to pick one, what to look for, or how to report what I find. This course answered all of that, from the very beginning to the end.
 
 My goal is to become a penetration tester and a bug hunter. This course is the theory base for that goal. The hands-on practice comes from my TryHackMe labs and the Defronix Bug Bounty Free Training playlist, which is my main roadmap. But this course is where I first learned, in full detail, what bug bounty really is.
 
@@ -24,11 +24,11 @@ Below is the overview of the modules I completed. For each one I have written wh
 
 ### Bug bounty platforms
 
-I learned where bug bounty work is actually found — on platforms like **HackerOne**, **Bugcrowd**, and **Intigriti**. Companies list their programs there, and hunters pick a program, test it in scope, and report what they find.
+I learned where bug bounty work is actually found — on platforms like **HackerOne**, **Bugcrowd**, and **Intigriti**. Companies list their programs there, and I pick a program, test it in scope, and report what I find.
 
 ### Penetration testing is not the same as bug bounty
 
-Before this course I thought penetration testing and bug bounty were the same thing. Now I understand the difference. A **penetration tester** tests a program while it is being created, again and again, to check whether it is vulnerable. A **bug bounty hunter** works after the program has launched, hunting continuously so that no vulnerability stays hidden in the system, and the people who run the program keep removing what hunters find.
+Before this course I thought penetration testing and bug bounty were the same thing. Now I understand the difference. In **penetration testing**, I test a program while it is being created, again and again, to check whether it is vulnerable. In **bug bounty**, I work after the program has launched, hunting continuously so that no vulnerability stays hidden in the system, and the people who run the program keep removing what I find.
 
 ### Where to practise
 
@@ -36,7 +36,7 @@ The course showed me where I can practise: **PortSwigger Academy** and **TryHack
 
 ### The OWASP Top 10
 
-I learned the **OWASP Top 10** — the most common and most serious web vulnerabilities — and why it is the first list a hunter should know.
+I learned the **OWASP Top 10** — the most common and most serious web vulnerabilities — and why it is the first list I should know.
 
 ### Tools — which tool for which job
 
@@ -48,11 +48,11 @@ I learned what kinds of **vulnerabilities** exist — software flaws, network fl
 
 ### Choosing a program — VDP vs BBP
 
-I learned how to select a bug and a program. There are two main kinds of programs. A **VDP (Vulnerability Disclosure Program)** does not pay money; reporting there improves your ranking and reputation. A **BBP (Bug Bounty Program)** sets a prize and pays a monetary reward for valid findings. Programs can also be **public** or **private**: a public program is open to anyone, while a private program is invite-only, for hunters the platform already trusts. I also learned about **in-scope** and **out-of-scope**: in-scope is what I am allowed to test, and out-of-scope is what I must not touch. Testing something out of scope is not allowed, even if I find a bug there. I learned to read a program's rules, check how open and clear it is, and look at its **response** — how the team replies — to judge whether the program is really valid.
+I learned how to select a bug and a program. There are two main kinds of programs. A **VDP (Vulnerability Disclosure Program)** does not pay money; reporting the bugs improves ranking and reputation. A **BBP (Bug Bounty Program)** sets a prize and pays a monetary reward for valid findings. Programs can also be **public** or **private**: a public program is open to anyone, while a private program is invite-only — I would need the platform to trust me first before getting an invite. I also learned about **in-scope** and **out-of-scope**: in-scope is what I am allowed to test, and out-of-scope is what I must not touch. Testing something out of scope is not allowed, even if I find a bug there. I learned to read a program's rules, check how open and clear it is, and look at its **response** — how the team replies — to judge whether the program is really valid.
 
 ### Avoiding duplicates, and beginner tips
 
-I learned how to choose programs so my findings are not **duplicates** of what someone else already reported, and what a beginner should do first: start small, stay in scope, and build up slowly.
+I learned how to choose programs so what I report is not a **duplicate** of something already reported, and what I should do first as a beginner: start small, stay in scope, and build up slowly.
 
 ### Writing a quality report
 
