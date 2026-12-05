@@ -18,9 +18,9 @@ What I learned across these sections: the basics of cyber security, how computer
 
 Below is the overview of the sections I have completed so far. For each lab I have written what I learned from it, and how it will help me in the future.
 
-## Section 1: Introduction to Cyber Security
+## *Section 1: Introduction to Cyber Security*
 
-### Lab One: Offensive Security Intro
+### Lab 01: Offensive Security Intro
 
 **What I learned:** What offensive security is, how attackers think, and how a penetration tester finds weaknesses in a system.
 
