@@ -60,7 +60,7 @@ I learned how to prepare and present a quality **vulnerability report** — what
 
 ### Staying current — news portals and rewards
 
-I learned which news portals to check regularly to learn about new bugs as they appear, and how **rewards** work — how they are given and who gives them.
+I learned which news portals to check regularly to learn about new bugs as they appear — **The Hacker News**, **BleepingComputer**, **Krebs on Security**, **Dark Reading**, **SecurityWeek**, and **PortSwigger Daily Swig** — and how **rewards** work — how they are given and who gives them.
 
 ### Best practices and communication
 
