@@ -257,6 +257,32 @@ I completed the TryHackMe Pre-Security path on 06 December 2026.
 
 **Certificate:** [Pre-Security Professional Certificate (SEC0)]() "In Process"
 
+## Pre-Security Path — Summary Report
+
+TryHackMe Pre-Security (SEC0) — 7 sections, 31 labs — completed 06 December 2026.
+
+**What I learned, start to finish**
+
+- **Introduction to Cyber Security** — offensive and defensive security, and cyber careers. It gave me my direction: SOC as the entry route, Red Team practice alongside.
+- **Computer Fundamentals** — what is inside a computer, computer types, client-server, virtualization, cloud. The base for understanding every system I will test or defend.
+- **Operating System Basics** — how operating systems work, Windows and Linux, the command line, OS security. The base for Windows and Linux work in SOC and pentesting.
+- **Software Basics** — binary and hex, data encoding, Python, JavaScript, SQL. My first coding and database skills, the base of scripting, web attacks, and SQL injection.
+- **Network Fundamentals** — networking, LAN, OSI model, packets and frames. The base for reading traffic and finding where a problem sits in a network.
+- **How the Web Works** — DNS, HTTP, how websites work. The base for web testing, where almost every attack and alert lives.
+- **Attacks & Defenses** — CIA Triad, cryptography, thinking like a hacker and like a defender. It joined everything into one picture: how attacks happen, and how defence stops them.
+
+**Commands I used, in short**
+
+- Python: I used print(), input(), int(), random, and while loops to build the guessing game.
+- JavaScript: I used node, console.log(), parseInt(), and readline to build the same game.
+- SQL: I used SELECT, WHERE, and ORDER BY to ask the database questions.
+- Gobuster: I used it for finding hidden pages.
+- Hydra: I used it for guessing passwords.
+
+**How it will help me in future**
+
+This path gave me the foundation for the Junior Penetration Tester path and for SOC work: I can now read a system, a network, and a website, find where it is weak, explain how to fix it, and think on both the Red and Blue side.
+
 ## Also posted on
 
 - LinkedIn: *link will be added once posted*
