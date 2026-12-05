@@ -18,19 +18,6 @@ I'm just after graduation with my degree in Networking and Information Systems, 
 - **Google Cybersecurity Professional Certificate** — in progress
 - Next cert target: Security+
 
-## Direction
-
-- Entry route: SOC
-- Practice alongside: Red Team / penetration testing
-- All lab work here is labelled as lab / project work, not job experience.
-
-## Blog posts
-
-Each thing I complete becomes one short post here, then the same post goes on Hashnode with a link back to this repo.
-
-- `posts/` — write-ups, one file per topic
-- `labs/` — hands-on lab notes (TryHackMe, Defronix)
-
 ## Links
 
 - LinkedIn: https://www.linkedin.com/in/mahafuzfaysal2104/
