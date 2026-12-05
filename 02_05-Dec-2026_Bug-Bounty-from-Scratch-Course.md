@@ -48,7 +48,7 @@ I learned what kinds of **vulnerabilities** exist — software flaws, network fl
 
 ### Choosing a program — VDP vs BBP
 
-I learned how to select a bug and a program. There are two main kinds of programs. A **VDP (Vulnerability Disclosure Program)** does not pay money; reporting there improves your ranking and reputation. A **BBP (Bug Bounty Program)** sets a prize and pays a monetary reward for valid findings. Programs can also be **public** or **private**: a public program is open to anyone, while a private program is invite-only, for hunters the platform already trusts. I learned to read a program's rules, check how open and clear it is, and look at its **response** — how the team replies — to judge whether the program is really valid.
+I learned how to select a bug and a program. There are two main kinds of programs. A **VDP (Vulnerability Disclosure Program)** does not pay money; reporting there improves your ranking and reputation. A **BBP (Bug Bounty Program)** sets a prize and pays a monetary reward for valid findings. Programs can also be **public** or **private**: a public program is open to anyone, while a private program is invite-only, for hunters the platform already trusts. I also learned about **in-scope** and **out-of-scope**: in-scope is what I am allowed to test, and out-of-scope is what I must not touch. Testing something out of scope is not allowed, even if I find a bug there. I learned to read a program's rules, check how open and clear it is, and look at its **response** — how the team replies — to judge whether the program is really valid.
 
 ### Avoiding duplicates, and beginner tips
 
