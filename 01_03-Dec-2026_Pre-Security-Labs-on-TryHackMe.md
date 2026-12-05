@@ -6,7 +6,7 @@
 
 ## My journey so far
 
-I have been working through these labs for the last six months, more than six months actually. I was learning and completing the labs, but I was not updating anything anywhere. So I have decided to update each section from now on, one by one, starting with this post.
+I have been working through these labs for the last one and a half months. I was learning and completing the labs, but I was not updating anything anywhere. So I have decided to update each section from now on, one by one, starting with this post.
 
 My goal is to become a Junior Penetration Tester just for now, but I am keen to learn through Red Teaming. Inside TryHackMe Learning, the first task is Computer Science Basics. In that, Pre-Security comes first. So before anything else, I have to complete Pre-Security. That is why I started with Pre-Security.
 
