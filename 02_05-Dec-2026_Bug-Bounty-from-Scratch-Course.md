@@ -1,4 +1,4 @@
-# Bug Bounty from Scratch (Course)
+# Bug Bounty from Scratch (Coursera)
 
 **Date:** 05 December 2026  
 **Author:** MD Mahafuz Faysal  
@@ -20,95 +20,55 @@ What I learned across the course: what a bug bounty program is and how it works,
 
 Below is the overview of the modules I completed. For each one I have written what I learned from it, and how it will help me in the future.
 
-## *Section 01: How Bug Bounty Works*
+## The course in detail: what I learned, topic by topic
 
-### Lab 01: Introduction to Bug Bounties and How They Work
+### Bug bounty platforms
 
-**What I learned:** What bug bounty is, how bug bounty platforms work, why companies run these programs, and how they fit into ethical hacking.
+I learned where bug bounty work is actually found — on platforms like **HackerOne**, **Bugcrowd**, and **Intigriti**. Companies list their programs there, and hunters pick a program, test it in scope, and report what they find.
 
-**How it will help me in future:** This is the starting point of my bug bounty journey. Before I hunt for anything, I need to understand the system I am working in. This module gave me that full picture, and it is the base everything else in the course builds on.
+### Penetration testing is not the same as bug bounty
 
-### Lab 02: Preparing to Participate in a Bug Bounty Program
+Before this course I thought penetration testing and bug bounty were the same thing. Now I understand the difference. A **penetration tester** tests a program while it is being created, again and again, to check whether it is vulnerable. A **bug bounty hunter** works after the program has launched, hunting continuously so that no vulnerability stays hidden in the system, and the people who run the program keep removing what hunters find.
 
-**What I learned:** The steps to prepare before joining a program: understanding the rules, analysing the system I want to test, and selecting the right tools.
+### Where to practise
 
-**How it will help me in future:** Preparation is what keeps a hunter safe and legal. I will use this every time I join a program: read the rules first, understand the target, and only then start testing. It also connects directly to my TryHackMe labs, where I practise the same way.
+The course showed me where I can practise: **PortSwigger Academy** and **TryHackMe**, along with labs like **DVWA**, **bWAPP**, **Metasploitable2**, and **OWASP Juice Shop**. These are the places I will keep using to turn this theory into practice.
 
-## *Section 02: Choosing the Right Program*
+### The OWASP Top 10
 
-### Lab 01: How to Choose a Bug Bounty Program
+I learned the **OWASP Top 10** — the most common and most serious web vulnerabilities — and why it is the first list a hunter should know.
 
-**What I learned:** How to choose a program: the types of programs, how rewards work, and how open and clear a program is about its rules.
+### Tools — which tool for which job
 
-**How it will help me in future:** Choosing the right target matters more than testing fast. When I start hunting on HackerOne, Bugcrowd, or Intigriti, I will use this to pick programs that fit my level and pay fairly, instead of wasting time on the wrong target.
+Everything here was theoretical, but I learned which tool is used for what: **Burp Suite** for web testing, **Nmap** for network scanning, **SQLmap** for **SQL injection**, **Shodan** for finding internet-connected devices, **Maltego** for **OSINT**, **WhatWeb** for fingerprinting, **WPScan** for WordPress, **Dirsearch** for directory enumeration, **SecLists** for wordlists, **Wireshark** for network analysis, **Metasploit** for exploitation, **Mimikatz** for credential extraction, **John the Ripper** for password testing, **Gitrob** for finding leaks in GitHub repos, **Google Dorks** for search-based discovery, and **ExploitDB** for finding known exploits. I also learned about security distributions like **Kali Linux**, **Parrot Security OS**, and **BlackArch Linux**.
 
-## *Section 03: Security Concepts and Vulnerabilities*
+### Vulnerabilities and how they are exploited
 
-### Lab 01: Basic Security Concepts and Vulnerabilities
+I learned what kinds of **vulnerabilities** exist — software flaws, network flaws, and configuration flaws — and how each one is exploited: **SQL injection** (error-based, time-based, blind, and join-based), **XSS** (reflected, stored, and DOM-based), **RCE** (remote code execution), **privilege escalation**, **subdomain takeover**, **information leaks**, **code injection**, and **business logic flaws**. I also learned the methods behind them, like advanced enumeration, code analysis, and **SSL analysis**.
 
-**What I learned:** The basic ideas behind security: what threats, vulnerabilities, and exploits are, how they affect a system, and why patching and security checks matter.
+### Choosing a program — VDP vs bounty programs
 
-**How it will help me in future:** These are the words and ideas I will use every day as a penetration tester and bug hunter. When I read a report or write one, I need to know exactly what a vulnerability is and how serious it is. This module gave me that language.
+I learned how to select a bug and a program. There are different types of programs. A **VDP (Vulnerability Disclosure Program)** does not pay money; it improves your ranking. A bounty program sets a prize and pays a monetary reward. I learned to read a program's rules, check how open and clear it is, and look at its **response** — how the team replies — to judge whether the program is really valid.
 
-### Lab 02: Types of Vulnerabilities
+### Avoiding duplicates, and beginner tips
 
-**What I learned:** The types of vulnerabilities: software flaws, network flaws, and configuration flaws, and how to reduce the risk from each of them.
+I learned how to choose programs so my findings are not **duplicates** of what someone else already reported, and what a beginner should do first: start small, stay in scope, and build up slowly.
 
-**How it will help me in future:** This is the map of what I will be hunting for. In my Defronix learning and my TryHackMe labs, I practise on these same types: XSS, SQLi, IDOR, CSRF, SSRF, and more. Knowing the types first helps me recognise them faster when I see them in a real target.
+### Writing a quality report
 
-## *Section 04: Testing Methods and Tools*
+I learned how to prepare and present a quality **vulnerability report** — what the problem is, how serious it is, how to fix it, and how to write it so anyone can understand it. A bug is only worth something if the report is good.
 
-### Lab 01: Methodologies for Security Testing
+### Staying current — news portals and rewards
 
-**What I learned:** The structured methods for testing security, including the OWASP guidelines and the phases of a penetration test.
+I learned which news portals to check regularly to learn about new bugs as they appear, and how **rewards** work — how they are given and who gives them.
 
-**How it will help me in future:** A good hunter does not test randomly. I will follow a method every time: plan, test, confirm, and report. This connects directly to my Junior Penetration Tester path on TryHackMe, where I will use the same OWASP-based method in the OWASP Top 10 section.
+### Best practices and communication
 
-### Lab 02: Required Tools and Resources
+I learned the non-technical side: ethics, knowing the rules of a program, and communicating like a professional with security teams, so I stay safe, legal, and effective.
 
-**What I learned:** The tools and resources I need for bug bounty: ExploitDB, security distributions, blogs, and training, and how to use them to find, test, and report vulnerabilities.
+## Summary
 
-**How it will help me in future:** Tools do the heavy work in hunting. I already use Burp Suite, Nmap, and Shodan in my labs. This module showed me the full toolbox around them, so I know where to look when I need an exploit, a payload, or a guide.
-
-### Lab 03: Advanced Techniques to Search for Vulnerabilities
-
-**What I learned:** Advanced ways to search for vulnerabilities: scanning, reading code, and privilege escalation, to find the deeper problems in an application or a system.
-
-**How it will help me in future:** Beginner hunting finds the easy bugs. The advanced techniques are what will set my reports apart later. As I grow in my labs, I will practise these methods so I can find the problems other hunters miss.
-
-## *Section 05: Reporting, Best Practices, and Communication*
-
-### Lab 01: How to Prepare and Present Quality Vulnerability Reports
-
-**What I learned:** How to write a clear vulnerability report: what the problem is, how serious it is, how to fix it, and how to write it so anyone can understand it.
-
-**How it will help me in future:** A bug is only worth something if the report is good. This is one of the most important skills in bug bounty and in penetration testing. In my TryHackMe write-ups and my future reports, I will use this structure every time.
-
-### Lab 02: Trends in the World of Bug Bounties
-
-**What I learned:** The trends in bug bounty, how hunters work together, and the tools that make cybersecurity practice better.
-
-**How it will help me in future:** Bug bounty changes fast. Knowing the trends helps me keep my skills current and learn what the community is focusing on now, instead of only what was true a few years ago.
-
-### Lab 03: Best Practices and Tips for Bug Bounty Programs
-
-**What I learned:** The non-technical best practices: ethics, knowing the rules of a program, and communicating like a professional, so I stay safe and effective.
-
-**How it will help me in future:** Ethics and rules are what separate a bug hunter from an attacker. I will only test what is in scope, and I will follow the program's policy every time. This keeps my work legal and my name clean.
-
-### Lab 04: Effective Communication with Security Teams and Management of Rewards
-
-**What I learned:** How to talk with security teams about a finding, and how rewards are handled.
-
-**How it will help me in future:** Finding a bug is only half the job. The other half is talking with the team, answering their questions, and getting the report accepted. I will use this when I submit my first real reports on HackerOne, Bugcrowd, or Intigriti.
-
-## *Section 06: Summary*
-
-### Lab 01: Summary of What Has Been Learned
-
-**What I learned:** A full summary of everything in the course, from what bug bounty is to how to report a finding.
-
-**How it will help me in future:** This pulled the whole course together for me. When I look back at this post, I can see the full journey in one place: theory first, then practice in my labs, then real hunting.
+This course gave me the full theory of bug bounty in one place: what it is, where the programs live, how to choose one, what vulnerabilities to look for, which tools and methods to use, and how to report what I find. What I did not get from this course is hands-on practice — that part was theoretical. The practice comes next: my TryHackMe labs, the Defronix playlist, and then real hunting on platforms like **HackerOne**, **Bugcrowd**, and **Intigriti**, in scope, by the rules, and with good reports.
 
 ## My certificate
 
