@@ -322,5 +322,5 @@ This path gave me the foundation for the Junior Penetration Tester path and for 
 ## Also posted on
 
 - LinkedIn: *link will be added once posted*
-- Hashnode: *link will be added once posted*
+- Hashnode: [Pre-Security Labs on TryHackMe](https://mahafuzfaysal2104.hashnode.dev/pre-security-labs-on-tryhackme)
 
