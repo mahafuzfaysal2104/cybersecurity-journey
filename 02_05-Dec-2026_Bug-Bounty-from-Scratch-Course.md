@@ -40,11 +40,45 @@ I learned the **OWASP Top 10** — the most common and most serious web vulnerab
 
 ### Tools — which tool for which job
 
-Everything here was theoretical, but I learned which tool is used for what: **Burp Suite** for web testing, **Nmap** for network scanning, **SQLmap** for **SQL injection**, **Shodan** for finding internet-connected devices, **Maltego** for **OSINT**, **WhatWeb** for fingerprinting, **WPScan** for WordPress, **Dirsearch** for directory enumeration, **SecLists** for wordlists, **Wireshark** for network analysis, **Metasploit** for exploitation, **Mimikatz** for credential extraction, **John the Ripper** for password testing, **Gitrob** for finding leaks in GitHub repos, **Google Dorks** for search-based discovery, and **ExploitDB** for finding known exploits. I also learned about security distributions like **Kali Linux**, **Parrot Security OS**, and **BlackArch Linux**.
+Everything here was theoretical, but I learned which tool is used for what:
+
+| Tool | Used for |
+| --- | --- |
+| **Burp Suite** | web testing |
+| **Nmap** | network scanning |
+| **SQLmap** | **SQL injection** |
+| **Shodan** | finding internet-connected devices |
+| **Maltego** | **OSINT** |
+| **WhatWeb** | fingerprinting |
+| **WPScan** | WordPress |
+| **Dirsearch** | directory enumeration |
+| **SecLists** | wordlists |
+| **Wireshark** | network analysis |
+| **Metasploit** | exploitation |
+| **Mimikatz** | credential extraction |
+| **John the Ripper** | password testing |
+| **Gitrob** | finding leaks in GitHub repos |
+| **Google Dorks** | search-based discovery |
+| **ExploitDB** | finding known exploits |
+
+I also learned about security distributions like **Kali Linux**, **Parrot Security OS**, and **BlackArch Linux**.
 
 ### Vulnerabilities and how they are exploited
 
-I learned what kinds of **vulnerabilities** exist — software flaws, network flaws, and configuration flaws — and how each one is exploited: **SQL injection** (error-based, time-based, blind, and join-based), **XSS** (reflected, stored, and DOM-based), **RCE** (remote code execution), **privilege escalation**, **subdomain takeover**, **information leaks**, **code injection**, and **business logic flaws**. I also learned the methods behind them, like advanced enumeration, code analysis, and **SSL analysis**.
+I learned what kinds of **vulnerabilities** exist — software flaws, network flaws, and configuration flaws — and how each one is exploited:
+
+| Vulnerability | Types |
+| --- | --- |
+| **SQL injection** | error-based, time-based, blind, join-based |
+| **XSS** | reflected, stored, DOM-based |
+| **RCE** | remote code execution |
+| **Privilege escalation** | — |
+| **Subdomain takeover** | — |
+| **Information leaks** | — |
+| **Code injection** | — |
+| **Business logic flaws** | — |
+
+I also learned the methods behind them, like advanced enumeration, code analysis, and **SSL analysis**.
 
 ### Choosing a program — VDP vs BBP
 
